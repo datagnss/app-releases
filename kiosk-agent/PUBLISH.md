@@ -61,6 +61,27 @@ curl.exe -s https://raw.githubusercontent.com/datagnss/app-releases/main/kiosk-a
 
 返回的 version 是新版本即可。raw 地址可能有几分钟缓存。机台会在下一次检查、空闲且在升级时段内时切换。
 
+## 发布 UI
+
+UI（消费者界面和本机运维页）放在本仓库的 `kiosk-ui/` 目录，用法和 agent 一样，只是文件换成 `kiosk-ui.zip`：
+
+```powershell
+cd <kiosk>\agent
+$v = git rev-parse --short HEAD
+go run ./cmd/kiosk-release publish -dir ..\ui -version ui-$v `
+  -key C:\work\Marketing\KIOSK\keys\update-signing.key `
+  -out <app-releases>\kiosk-ui
+cd <app-releases>
+git add kiosk-ui
+git commit -m "Publish KIOSK UI ui-$v"
+git push origin main
+```
+
+- **打包规则：** 排除 node_modules、.git 和 *.orig，文件时间戳固定。内容相同时，生成的 zip 也完全相同。
+- **机台怎么判断版本：** 看 UI 目录里的 `.release.json`。手工拷进去的 UI 没有这个文件，所以第一次检查时一定会换成目录里的包。
+- **切换和回滚：** agent 和 UI 作为一个整体切换。新 UI 搭配机台正在跑的 agent，新 agent 也搭配正在跑的 UI。试运行不通过时，两者一起回到上一版。
+- **下载地址：** 机台默认从 `kiosk-agent/windows-amd64` 的同级目录 `kiosk-ui` 取 UI。可以用 `KIOSK_UI_UPDATE_URL` 另设地址，设为 `off` 则关闭 UI 更新。
+
 ## 注意事项
 
 - **只改这三个文件，不要手工编辑 latest.json。** 改动后签名会失效，所有机台都会拒绝更新。
