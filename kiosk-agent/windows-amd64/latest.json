@@ -1,7 +1,7 @@
 {
   "file": "kiosk-agent.exe",
-  "publishedAt": "2026-12-04T10:30:54Z",
-  "sha256": "5b1ec5b80422cae999391358fdb4d1e563991725a3610226007faca692a8d7fe",
-  "size": 2251264,
-  "version": "rollback-drill-crash"
+  "publishedAt": "2026-12-04T10:51:25Z",
+  "sha256": "e949008ff482459ab8f7e1093e4bce8fd2aa66ef02dcc592b8f6f0f43931a6a0",
+  "size": 13493760,
+  "version": "8f58647-u1"
 }
