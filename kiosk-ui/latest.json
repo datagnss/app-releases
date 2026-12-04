@@ -1,7 +1,7 @@
 {
   "file": "kiosk-ui.zip",
-  "publishedAt": "2026-12-04T11:08:40Z",
-  "sha256": "5e8ad2e939a744568ab244a4212de962221e5e3f7da0d3949ab18aa3a2bc98a1",
-  "size": 35853,
-  "version": "ui-7ed4b71"
+  "publishedAt": "2026-12-04T11:11:19Z",
+  "sha256": "a01a687b11c000e5450e464914160e910a0fce46934071b5874881bcc8745668",
+  "size": 34695,
+  "version": "ui-rollback-drill"
 }
