@@ -1,7 +1,7 @@
 {
   "file": "kiosk-agent.exe",
-  "publishedAt": "2026-12-04T11:21:57Z",
-  "sha256": "eb42756f81a98c3f59b6e83cdde33338f295ad46a01f42b9a4186869a0317c1d",
-  "size": 13603840,
-  "version": "c28813b"
+  "publishedAt": "2026-12-04T15:30:08Z",
+  "sha256": "a7dbbb283bc89f880ebab725d983fc15f702a4d7350f51915cdfa0de59fdba6c",
+  "size": 13604352,
+  "version": "061e53c"
 }
