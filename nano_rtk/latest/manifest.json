@@ -1,25 +1,25 @@
 {
-  "version": "1.0.8.1499.935d0a",
-  "release_url": "https://github.com/datagnss/app-releases/releases/tag/nano-rtk-v1.0.8.1499.935d0a",
+  "version": "1.0.8.1499.935d0b",
+  "release_url": "https://github.com/datagnss/app-releases/releases/tag/nano-rtk-v1.0.8.1499.935d0b",
   "release_date": "2026-12-07",
-  "source_commit": "65d0c9aca89cc01940367b22d3690820e2b50a94",
-  "source_release_tag": "1.0.8.1499.935d0a",
+  "source_commit": "7db0475b4cd7927ed96abcead2d617603805172f",
+  "source_release_tag": "1.0.8.1499.935d0b",
   "boards": {
     "v32": {
       "model": "v3.2",
       "assets": {
         "ota": {
-          "name": "nano.rtk.15.v3_2.1.0.8.1499.935d0a.dgfw",
-          "size": 3410160,
-          "sha256": "d7a5e97c85855bedabea822d58ffe77c29be22eaef14412c1e29fd3dd6255aa2",
-          "url": "https://raw.githubusercontent.com/datagnss/app-releases/8b8190d2ca8b477ec8179821536b9393b1e36bdf/nano_rtk/versions/1.0.8.1499.935d0a/nano.rtk.15.v3_2.1.0.8.1499.935d0a.dgfw",
+          "name": "nano.rtk.15.v3_2.1.0.8.1499.935d0b.dgfw",
+          "size": 3410224,
+          "sha256": "f9d3b3c3ec73c994b6d1811147d87d4dc90046c4b4e90e0b5fd2f632669b3601",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/832135fceda9e284994d71964acdede1e0e4867f/nano_rtk/versions/1.0.8.1499.935d0b/nano.rtk.15.v3_2.1.0.8.1499.935d0b.dgfw",
           "web_update_ui": true
         },
         "full_flash": {
-          "name": "nano.rtk.15.v3_2.1.0.8.1499.935d0a.bin",
+          "name": "nano.rtk.15.v3_2.1.0.8.1499.935d0b.bin",
           "size": 8323072,
-          "sha256": "4287ac1910970069453e8d57e55afb36496f69281982e1ea6ec7562de63471aa",
-          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0a/nano.rtk.15.v3_2.1.0.8.1499.935d0a.bin"
+          "sha256": "7920815634489e2fb22138c84c380c941ed0853d26ea366523dbd94097465dbc",
+          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0b/nano.rtk.15.v3_2.1.0.8.1499.935d0b.bin"
         }
       }
     },
@@ -27,17 +27,17 @@
       "model": "v3.5",
       "assets": {
         "ota": {
-          "name": "nano.rtk.15.v3_5.1.0.8.1499.935d0a.dgfw",
-          "size": 3961168,
-          "sha256": "a71bd49677a3812fd23c287cb5195439da03c14702b4e358746da45624e18000",
-          "url": "https://raw.githubusercontent.com/datagnss/app-releases/8b8190d2ca8b477ec8179821536b9393b1e36bdf/nano_rtk/versions/1.0.8.1499.935d0a/nano.rtk.15.v3_5.1.0.8.1499.935d0a.dgfw",
+          "name": "nano.rtk.15.v3_5.1.0.8.1499.935d0b.dgfw",
+          "size": 3961200,
+          "sha256": "c04d28289ceeb411f5090a0e35c95ee213e2dbeb3d1337f651794dfcaa1dd863",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/832135fceda9e284994d71964acdede1e0e4867f/nano_rtk/versions/1.0.8.1499.935d0b/nano.rtk.15.v3_5.1.0.8.1499.935d0b.dgfw",
           "web_update_ui": true
         },
         "full_flash": {
-          "name": "nano.rtk.15.v3_5.1.0.8.1499.935d0a.bin",
+          "name": "nano.rtk.15.v3_5.1.0.8.1499.935d0b.bin",
           "size": 8323072,
-          "sha256": "70431926cb4b689d0003cfc6327d665eb32d351f624ecb532af54e0fb11cb570",
-          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0a/nano.rtk.15.v3_5.1.0.8.1499.935d0a.bin"
+          "sha256": "a33e5856133427e574b43db608a023d4348cd082f805d6dfa91040f4d30cfae3",
+          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0b/nano.rtk.15.v3_5.1.0.8.1499.935d0b.bin"
         }
       }
     },
@@ -45,17 +45,17 @@
       "model": "v3.5D",
       "assets": {
         "ota": {
-          "name": "nano.rtk.15.v3_5d.1.0.8.1499.935d0a.dgfw",
-          "size": 3963552,
-          "sha256": "f771ba007fe9bfc12d5dbc84afab1f97de91d477893f6f63e1d0da3b0a2d7f8b",
-          "url": "https://raw.githubusercontent.com/datagnss/app-releases/8b8190d2ca8b477ec8179821536b9393b1e36bdf/nano_rtk/versions/1.0.8.1499.935d0a/nano.rtk.15.v3_5d.1.0.8.1499.935d0a.dgfw",
+          "name": "nano.rtk.15.v3_5d.1.0.8.1499.935d0b.dgfw",
+          "size": 3963584,
+          "sha256": "33cf347e2daa5d0b6961766ca53af8885734c63c582ae9dd7890203af9eddc0a",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/832135fceda9e284994d71964acdede1e0e4867f/nano_rtk/versions/1.0.8.1499.935d0b/nano.rtk.15.v3_5d.1.0.8.1499.935d0b.dgfw",
           "web_update_ui": true
         },
         "full_flash": {
-          "name": "nano.rtk.15.v3_5d.1.0.8.1499.935d0a.bin",
+          "name": "nano.rtk.15.v3_5d.1.0.8.1499.935d0b.bin",
           "size": 8323072,
-          "sha256": "c266ee0ab345c0cfe33cae695b95de8921c899e2acddaa4c2f5d73a87f649d0f",
-          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0a/nano.rtk.15.v3_5d.1.0.8.1499.935d0a.bin"
+          "sha256": "40234c7639ad1a9c65f9c80fd3d256fd75e68e1ebb351d8fe4257ac056d31e7f",
+          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0b/nano.rtk.15.v3_5d.1.0.8.1499.935d0b.bin"
         }
       }
     },
@@ -63,17 +63,17 @@
       "model": "v3.5D PPP",
       "assets": {
         "ota": {
-          "name": "nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0a.dgfw",
-          "size": 3962688,
-          "sha256": "03bed22d3e6b1f4187dfb4f240035cf313ac77da9f4e4b0d153739f9400ade65",
-          "url": "https://raw.githubusercontent.com/datagnss/app-releases/8b8190d2ca8b477ec8179821536b9393b1e36bdf/nano_rtk/versions/1.0.8.1499.935d0a/nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0a.dgfw",
+          "name": "nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0b.dgfw",
+          "size": 3962720,
+          "sha256": "af337e6e16cf3e7025c2749b5623c72d54f912900f3320f5f68eb96a849d3441",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/832135fceda9e284994d71964acdede1e0e4867f/nano_rtk/versions/1.0.8.1499.935d0b/nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0b.dgfw",
           "web_update_ui": true
         },
         "full_flash": {
-          "name": "nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0a.bin",
+          "name": "nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0b.bin",
           "size": 8323072,
-          "sha256": "4b3c615b57d2cc54b7c8773965f1a3292b4774e9dbbc47399bc74b4aa917a9b8",
-          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0a/nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0a.bin"
+          "sha256": "caf9a51c1bb2bae5a76ba65afa57d11c3bb8b9756991fbf16dc2850c93ab723a",
+          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1499.935d0b/nano.rtk.15.v3_5d_ppp.1.0.8.1499.935d0b.bin"
         }
       }
     }
