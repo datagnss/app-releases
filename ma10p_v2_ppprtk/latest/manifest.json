@@ -1,0 +1,27 @@
+{
+  "version": "0.8.0.150.fbb160",
+  "release_url": "https://github.com/datagnss/app-releases/releases/tag/ma10p-v2-ppprtk-v0.8.0.150.fbb160",
+  "release_date": "2026-12-15",
+  "source_commit": "fbb160d427782d4a891190993d7aec9f25391dbe",
+  "boards": {
+    "ma10p_v2_ppprtk": {
+      "model": "MA10P-V2",
+      "board_model": 3,
+      "assets": {
+        "ota": {
+          "name": "ma10p.v2.ppprtk.0.8.0.150.fbb160.dgfw",
+          "size": 4409984,
+          "sha256": "be6eeed2673469c2aeee8c836cc1ba8f11f668a921eb13ab5bd1640970d77e94",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/32135ba47a1aa1432b023afa21203bf4da4d3a8f/ma10p_v2_ppprtk/versions/0.8.0.150.fbb160/ma10p.v2.ppprtk.0.8.0.150.fbb160.dgfw",
+          "web_update_ui": true
+        },
+        "full_flash": {
+          "name": "ppprtk-0.8.0.150.fbb160-full-8MB.bin",
+          "size": 8323072,
+          "sha256": "3980a594355b2cfbfddd8f0f444b85a037441a5360ed18d92510480b379b8fb1",
+          "url": "https://github.com/datagnss/app-releases/releases/download/ma10p-v2-ppprtk-v0.8.0.150.fbb160/ppprtk-0.8.0.150.fbb160-full-8MB.bin"
+        }
+      }
+    }
+  }
+}
