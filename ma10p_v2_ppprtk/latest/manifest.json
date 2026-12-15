@@ -1,25 +1,25 @@
 {
-  "version": "0.8.0.150.fbb160",
-  "release_url": "https://github.com/datagnss/app-releases/releases/tag/ma10p-v2-ppprtk-v0.8.0.150.fbb160",
+  "version": "0.8.0.151.a9c099",
+  "release_url": "https://github.com/datagnss/app-releases/releases/tag/ma10p-v2-ppprtk-v0.8.0.151.a9c099",
   "release_date": "2026-12-15",
-  "source_commit": "fbb160d427782d4a891190993d7aec9f25391dbe",
+  "source_commit": "a9c0992e3d193ebd21700a61b794409ed7e45aae",
   "boards": {
     "ma10p_v2_ppprtk": {
       "model": "MA10P-V2",
       "board_model": 3,
       "assets": {
         "ota": {
-          "name": "ma10p.v2.ppprtk.0.8.0.150.fbb160.dgfw",
+          "name": "ma10p.v2.ppprtk.0.8.0.151.a9c099.dgfw",
           "size": 4409984,
-          "sha256": "be6eeed2673469c2aeee8c836cc1ba8f11f668a921eb13ab5bd1640970d77e94",
-          "url": "https://raw.githubusercontent.com/datagnss/app-releases/32135ba47a1aa1432b023afa21203bf4da4d3a8f/ma10p_v2_ppprtk/versions/0.8.0.150.fbb160/ma10p.v2.ppprtk.0.8.0.150.fbb160.dgfw",
+          "sha256": "399a22e1bc14ae6be30a37f7200b5e9eaa0fd43529243c75d8e110e8b81ce4bc",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/30502f347c2cf466f3b50a69acae8ff96c36aca0/ma10p_v2_ppprtk/versions/0.8.0.151.a9c099/ma10p.v2.ppprtk.0.8.0.151.a9c099.dgfw",
           "web_update_ui": true
         },
         "full_flash": {
-          "name": "ppprtk-0.8.0.150.fbb160-full-8MB.bin",
+          "name": "ppprtk-0.8.0.151.a9c099-full-8MB.bin",
           "size": 8323072,
-          "sha256": "3980a594355b2cfbfddd8f0f444b85a037441a5360ed18d92510480b379b8fb1",
-          "url": "https://github.com/datagnss/app-releases/releases/download/ma10p-v2-ppprtk-v0.8.0.150.fbb160/ppprtk-0.8.0.150.fbb160-full-8MB.bin"
+          "sha256": "ba8481aaded98f5c36ade5f2c82b850206ad45e74d2126e7d45a75560909c044",
+          "url": "https://github.com/datagnss/app-releases/releases/download/ma10p-v2-ppprtk-v0.8.0.151.a9c099/ppprtk-0.8.0.151.a9c099-full-8MB.bin"
         }
       }
     }
