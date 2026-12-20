@@ -1,0 +1,27 @@
+{
+  "version": "1.0.8.1501.55e8d7",
+  "release_url": "https://github.com/datagnss/app-releases/releases/tag/nano-rtk-v1.0.8.1501.55e8d7",
+  "release_date": "2026-12-20",
+  "source_commit": "9968c0ac864a4126ff6f4b9fe442677dcddaed38",
+  "source_release_tag": "1.0.8.1501.55e8d7",
+  "boards": {
+    "v35": {
+      "model": "v3.5",
+      "assets": {
+        "ota": {
+          "name": "nano.rtk.15.v3_5.1.0.8.1501.55e8d7.dgfw",
+          "size": 3967168,
+          "sha256": "512aa6ffa4dad898953715547d7004ac06db5a3dc09a0934981ad2b360107f0c",
+          "url": "https://raw.githubusercontent.com/datagnss/app-releases/a4949e150078d3e7033b3ffb66c347c21b5997f1/nano_rtk/versions/1.0.8.1501.55e8d7/nano.rtk.15.v3_5.1.0.8.1501.55e8d7.dgfw",
+          "web_update_ui": true
+        },
+        "full_flash": {
+          "name": "nano.rtk.15.v3_5.1.0.8.1501.55e8d7.bin",
+          "size": 8323072,
+          "sha256": "32798166fdd86bf24879cbcb0ddbf887660be5631cffd9ee109d76bc938037a0",
+          "url": "https://github.com/datagnss/app-releases/releases/download/nano-rtk-v1.0.8.1501.55e8d7/nano.rtk.15.v3_5.1.0.8.1501.55e8d7.bin"
+        }
+      }
+    }
+  }
+}
